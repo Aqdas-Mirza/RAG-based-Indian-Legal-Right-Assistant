@@ -1,0 +1,8 @@
+streamlit
+elasticsearch
+sentence-transformers
+python-dotenv
+pypdf
+torch
+transformers
+huggingface-hub

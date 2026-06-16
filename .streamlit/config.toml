@@ -1,0 +1,10 @@
+[server]
+maxUploadSize = 300
+[theme]
+base="dark"
+primaryColor="#22c55e"      # green
+backgroundColor="#0b0f0c"
+secondaryBackgroundColor="#111827"
+textColor="#e5e7eb"
+font="sans serif"
+

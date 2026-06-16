@@ -1,0 +1,19 @@
+# Virtual environement
+env/
+
+# Environemnt variable
+.env
+
+# Python cache
+__pycache__/
+**/__pycache__/
+
+# Runtime/generated data
+chat_history/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+
+ipc_law.pdf
+app2.py
